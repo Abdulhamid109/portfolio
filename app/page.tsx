@@ -16,7 +16,7 @@ export default function Home() {
         </div>
       </header>
 
-      <div className="px-10 pt-24">
+      <div className="md:px-10 md:pt-24">
         <Homepage />
         <Aboutpage />
         <Projectspage/>
