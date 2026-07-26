@@ -66,14 +66,14 @@ const Navbar = () => {
       {open && (
         <div className="md:hidden mt-5 border-t border-zinc-700 pt-5">
           <ul className="flex flex-col gap-5 font-semibold">
-            <li className="hover:text-green-400">About</li>
-            <li className="hover:text-green-400">Skills</li>
-            <li className="hover:text-green-400">Projects</li>
+            <Link href={"#about"} className="hover:text-green-400">About</Link>
+            <Link href={"#techstack"} className="hover:text-green-400">Skills</Link>
+            <Link href={"#projects"} className="hover:text-green-400">Projects</Link>
           </ul>
 
           <div className="flex flex-col gap-4 mt-6">
             <a
-              href="https://linkedin.com"
+              href="https://linkedin.com/in/abdulhamid109"
               className="flex items-center gap-2 hover:text-green-400"
             >
               <FaLinkedin />
@@ -81,17 +81,19 @@ const Navbar = () => {
             </a>
 
             <a
-              href="https://github.com"
+              href="https://github.com/abdulhamid109"
               className="flex items-center gap-2 hover:text-green-400"
             >
               <FaSquareGithub />
               GitHub
             </a>
 
-            <button className="w-fit flex items-center gap-2 border border-green-500 px-4 py-2 rounded-lg hover:bg-green-500 hover:text-black transition">
+            <a 
+            href="mailto:abdulhamidpatel109@gmail.com"
+            className="w-fit flex items-center gap-2 border border-green-500 px-4 py-2 rounded-lg hover:bg-green-500 hover:text-black transition">
               <MdEmail />
               Contact Me
-            </button>
+            </a>
           </div>
         </div>
       )}

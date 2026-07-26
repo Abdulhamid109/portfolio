@@ -31,7 +31,7 @@ const Homepage = () => {
             <div className="text-center lg:text-left">
               <h2 className="text-3xl font-bold text-green-400">10+</h2>
               <p className="text-gray-400 uppercase text-sm tracking-wider">
-                Projects Completed
+                Industrial Projects Completed
               </p>
             </div>
           </div>
