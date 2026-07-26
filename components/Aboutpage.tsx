@@ -1,3 +1,4 @@
+import Link from "next/link";
 import React from "react";
 import { BiMailSend } from "react-icons/bi";
 import { BsCode } from "react-icons/bs";
@@ -70,7 +71,7 @@ const Aboutpage = () => {
                 <h2 className="text-xl font-semibold">
                   Full-Stack Developer
                 </h2>
-                <p className="text-green-400 mt-2">Building scalable products</p>
+                <Link href={"#projects"} className="hover:underline text-green-400 mt-2">Building scalable products</Link>
               </div>
 
               <BsCode className="text-green-400 text-3xl" />
@@ -83,7 +84,7 @@ const Aboutpage = () => {
                 <h2 className="text-xl font-semibold">
                   Available for Freelance
                 </h2>
-                <p className="text-green-400 mt-2">Let&apos;s build together</p>
+                <Link href={"mailto:abdulhamid109@gmail.com"} className="text-green-400 mt-2 hover:underline">Let&apos;s build together</Link>
               </div>
 
               <BiMailSend className="text-green-400 text-3xl" />
@@ -94,7 +95,9 @@ const Aboutpage = () => {
             <div className="flex justify-between items-center">
               <div>
                 <h2 className="text-xl font-semibold">Resume</h2>
-                <p className="text-green-400 mt-2">Download CV</p>
+                <Link 
+                href={"https://ik.imagekit.io/abdulhamid109/New_Abdulhamid_resume.pdf"}
+                className="text-green-400 mt-2 hover:underline">View CV</Link>
               </div>
 
               <GrDocument className="text-green-400 text-3xl" />
