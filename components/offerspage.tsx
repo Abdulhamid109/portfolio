@@ -160,7 +160,6 @@ const Offerspage = () => {
           ))}
         </div>
 
-        {/* Custom Project */}
         <div
           className="rounded-2xl border border-zinc-700 bg-zinc-900/60
           p-8 sm:p-10 flex flex-col md:flex-row
@@ -183,7 +182,7 @@ const Offerspage = () => {
           </div>
 
           <Link
-            href="#contact"
+            href="mailto:abdulhamidpatel109@gmail.com?subject=Discuss%20a%20custom%20project"
             className="shrink-0 px-6 py-3 rounded-xl bg-green-500
             text-black font-semibold hover:bg-green-400 transition
             flex items-center gap-2"
