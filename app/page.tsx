@@ -3,7 +3,9 @@ import CompaniesPage from "@/components/CompaniesPage";
 import ConnectPage from "@/components/connectPage";
 import Homepage from "@/components/Homepage";
 import Navbar from "@/components/Navbar";
+import Offerspage from "@/components/offerspage";
 import Projectspage from "@/components/Projectspage";
+import Servicepage from "@/components/servicepage";
 import TechStackPage from "@/components/TechStackPage";
 
 export default function Home() {
@@ -19,6 +21,8 @@ export default function Home() {
       <div className="md:px-10 md:pt-24">
         <Homepage />
         <Aboutpage />
+        <Servicepage/>
+        <Offerspage/>
         <Projectspage/>
         <TechStackPage/>
         {/* <CompaniesPage/> */}

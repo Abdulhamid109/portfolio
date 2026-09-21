@@ -26,6 +26,12 @@ const Navbar = () => {
           <Link href={"#projects"} className="cursor-pointer hover:text-green-400 transition">
             Projects
           </Link>
+          <Link href={"#services"} className="cursor-pointer hover:text-green-400 transition">
+            Services
+          </Link>
+          <Link href={"#offers"} className="cursor-pointer hover:text-green-400 transition">
+            Offers
+          </Link>
         </ul>
 
         <div className="hidden md:flex items-center gap-4">
@@ -69,6 +75,8 @@ const Navbar = () => {
             <Link href={"#about"} className="hover:text-green-400">About</Link>
             <Link href={"#techstack"} className="hover:text-green-400">Skills</Link>
             <Link href={"#projects"} className="hover:text-green-400">Projects</Link>
+            <Link href={"#services"} className="hover:text-green-400">Services</Link>
+            <Link href={"#offers"} className="hover:text-green-400">Offers</Link>
           </ul>
 
           <div className="flex flex-col gap-4 mt-6">

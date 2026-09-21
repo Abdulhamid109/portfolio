@@ -34,7 +34,7 @@ const Aboutpage = () => {
             </p>
 
             <p>
-              One of my biggest projects is <span className="text-green-400 font-semibold">Queueless</span>, a
+              One of my biggest projects is <a href="https://qlessa.vercel.app" target="blank" className="text-green-400 font-semibold">Queueless</a>, a
               real-time queue management platform that helps businesses reduce
               waiting times through live queue tracking, intelligent scheduling,
               location-aware notifications, and real-time updates using
@@ -42,7 +42,7 @@ const Aboutpage = () => {
             </p>
 
             <p>
-              I&apos;ve also built <span className="text-green-400 font-semibold">Cropide</span>, an AI-powered crop
+              I&apos;ve also built <a href="https://cropide.vercel.app" target="blank"  className="text-green-400 font-semibold">Cropide</a>, an AI-powered crop
               recommendation platform that combines machine learning with modern
               web technologies.
             </p>
